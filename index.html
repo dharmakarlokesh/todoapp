@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Smart To-Do List</h1>
+
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <input type="time" id="taskTime">
+            <button class="add-btn" onclick="addTask()"><i class="fa fa-plus"></i> Add Task</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <p id="taskCount"></p>
+
+        <div class="filters">
+            <button onclick="renderTasks('all')">All</button>
+            <button onclick="renderTasks('completed')">Completed</button>
+            <button onclick="renderTasks('pending')">Pending</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
